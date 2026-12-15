@@ -1,0 +1,21 @@
+# Runtime data & secrets (NEVER commit)
+data.json
+data.json.*
+lan-key.txt
+decisions.md
+
+# Logs & watcher runtime state
+*.log
+*-cursors.json
+*-lastid.txt
+*-notified*.txt
+*-watch.json
+*-watch.state
+
+# Local backups & shared outputs
+*.bak
+*.bak.*
+_archive/
+shared/
+.DS_Store
+Thumbs.db
